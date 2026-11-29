@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/c6127fa6-6739-4f2d-aeb9-7a619ecd0428
+
+
+
 ### Manufacturing Facility Digital Twin — Persistence & Database
 
 > Industry-Sponsored Engineering Project (Gulfstream Aerospace)
@@ -8,7 +14,7 @@
 
 ### Demo Video
 
-https://github.com/user-attachments/assets/YOUR-UPLOADED-VIDEO-ID
+https://github.com/user-attachments/assets/c6127fa6-6739-4f2d-aeb9-7a619ecd0428
 
 Demonstrating real-time telemetry ingestion, asynchronous AI audit persistence, connection pool stress testing, and live analytics.
 
