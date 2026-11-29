@@ -10,7 +10,7 @@
 
 https://github.com/user-attachments/assets/YOUR-UPLOADED-VIDEO-ID
 
-Demonstrating real-time telemetry ingestion, asynchronous AI audit persistence, 20-thread connection pool stress testing, and live `psql` analytics.
+Demonstrating real-time telemetry ingestion, asynchronous AI audit persistence, connection pool stress testing, and live analytics.
 
 ---
 
