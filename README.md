@@ -1,9 +1,3 @@
-
-
-https://github.com/user-attachments/assets/c6127fa6-6739-4f2d-aeb9-7a619ecd0428
-
-
-
 ### Manufacturing Facility Digital Twin — Persistence & Database
 
 > Industry-Sponsored Engineering Project (Gulfstream Aerospace)
